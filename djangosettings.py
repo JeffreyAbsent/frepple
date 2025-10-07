@@ -64,7 +64,7 @@ DATABASES = {
         # the ip4 address or the ip6 address here.
         # Leave as an empty string to use Unix domain
         # socket ("local" lines in pg_hba.conf).
-        "HOST": os.environ.get("POSTGRES_HOST", ""),
+        "HOST": os.environ.get("POSTGRES_HOST", "172.77.0.11"),
         # Specify the port number when using a TCP socket.
         "PORT": os.environ.get("POSTGRES_PORT", ""),
         "OPTIONS": {
