@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC  -Wno-error=date-time -shared -Wl,-soname,libfrepple.so -o libfrepple.so CMakeFiles/frepple.dir/dllmain.cpp.o CMakeFiles/frepple.dir/tags.cpp.o  libutils.a libmodel.a libsolver.a -lxerces-c libforecast.a -lpq /usr/lib/aarch64-linux-gnu/libpython3.12.so 

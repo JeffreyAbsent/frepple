@@ -1,0 +1,2 @@
+/usr/bin/ar qc libforecast.a CMakeFiles/forecast.dir/forecast/forecast.cpp.o CMakeFiles/forecast.dir/forecast/forecastsolver.cpp.o CMakeFiles/forecast.dir/forecast/measure.cpp.o CMakeFiles/forecast.dir/forecast/measure_compute.cpp.o CMakeFiles/forecast.dir/forecast/timeseries.cpp.o
+/usr/bin/ranlib libforecast.a

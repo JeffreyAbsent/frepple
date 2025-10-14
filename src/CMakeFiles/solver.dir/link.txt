@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsolver.a CMakeFiles/solver.dir/solver/operatordelete.cpp.o CMakeFiles/solver.dir/solver/solverbuffer.cpp.o CMakeFiles/solver.dir/solver/solverdemand.cpp.o CMakeFiles/solver.dir/solver/solverflow.cpp.o CMakeFiles/solver.dir/solver/solverload.cpp.o CMakeFiles/solver.dir/solver/solveroperation.cpp.o CMakeFiles/solver.dir/solver/solverplan.cpp.o CMakeFiles/solver.dir/solver/solverresource.cpp.o
+/usr/bin/ranlib libsolver.a

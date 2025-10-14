@@ -99,7 +99,7 @@ DATABASES = {
     # Adjust the range to include extra scenarios in the list.
     # When changing this, your apache configuration file also needs a matching adjustment.
     # THE NEXT LINE IS AUTOMATICALLY UPDATED IN SCENARIO MANAGEMENT WIDGET!
-    for i in range(3)
+    for i in range(4)
 }
 
 # Google analytics code to report usage statistics to.

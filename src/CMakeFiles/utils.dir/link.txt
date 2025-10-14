@@ -1,0 +1,2 @@
+/usr/bin/ar qc libutils.a CMakeFiles/utils.dir/utils/actions.cpp.o CMakeFiles/utils.dir/utils/date.cpp.o CMakeFiles/utils.dir/utils/library.cpp.o CMakeFiles/utils.dir/utils/python.cpp.o CMakeFiles/utils.dir/utils/xml.cpp.o CMakeFiles/utils.dir/utils/cache.cpp.o CMakeFiles/utils.dir/utils/database.cpp.o CMakeFiles/utils.dir/utils/json.cpp.o
+/usr/bin/ranlib libutils.a
